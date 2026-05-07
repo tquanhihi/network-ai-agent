@@ -1,0 +1,13 @@
+nornir
+nornir-netmiko
+nornir-utils
+ntc-templates
+gns3fy-next
+netaddr
+langgraph
+langchain
+langchain-groq
+langchain-openai
+pydantic
+python-dotenv
+chromadb

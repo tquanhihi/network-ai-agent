@@ -1,0 +1,13 @@
+python -p venv venv
+.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+## Chạy agent
+python main.py
+
+## Biến môi trường quan trọng (.env)
+- LLM_PROVIDER=groq hoặc local
+- Nếu dùng groq: cần GROQ_API_KEY
+- Nếu dùng local (Ollama/OpenAI-compatible): cần LOCAL_API_BASE và LOCAL_MODEL
+
+ssh -oKexAlgorithms=+diffie-hellman-group1-sha1 -oHostKeyAlgorithms=+ssh-rsa -oCiphers=+aes128-cbc -oMACs=+hmac-sha1 admin@192.168.150.10

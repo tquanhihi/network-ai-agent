@@ -1,0 +1,16 @@
+R1:
+  hostname: 192.168.150.11
+  groups:
+  - cisco_routers
+R2:
+  hostname: 192.168.150.12
+  groups:
+  - cisco_routers
+R3:
+  hostname: 10.2.3.3
+  groups:
+  - cisco_routers
+R4:
+  hostname: 10.4.1.4
+  groups:
+  - cisco_routers

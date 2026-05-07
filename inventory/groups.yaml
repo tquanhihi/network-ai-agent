@@ -1,0 +1,8 @@
+---
+cisco_routers:
+  platform: "ios"
+  connection_options:
+    netmiko:
+      extras:
+        fast_cli: true
+        global_delay_factor: 0.5

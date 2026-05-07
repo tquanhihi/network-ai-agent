@@ -1,0 +1,7 @@
+---
+username: "admin"
+password: "cisco123"
+connection_options:
+  netmiko:
+    extras:
+      global_delay_factor: 2 # Thêm delay tránh lỗi timeout khi lab GNS3 chậm
